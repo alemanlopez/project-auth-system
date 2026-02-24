@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 Auth System - Fullstack Project
 Descripción
 
@@ -119,3 +120,6 @@ LinkedIn: <https://www.linkedin.com/in/nick-lopez-63aa783a0?utm_source=share_via
 NOTA:
 En este proyecto he usado el nombre “Shadow” en ejemplos de usuarios y tokens porque me gusta y uso habitualmente como pronombre en juegos,users,etc...
 ¡Pero pueden sentirse libres de usar sus propios nombres, correos o cualquier dato! Todo funciona igual.
+=======
+# project-auth-system
+>>>>>>> f80aa3da43f2b0082451444293bba914c137a377
