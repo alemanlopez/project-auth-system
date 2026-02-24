@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - Auth API</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container">
+    <img src="assets/logo.gif" alt="Logo" class="logo">
+
+    <h2 id="welcomeMessage">Bienvenido, <span id="username">Usuario</span></h2>
+
+    <div id="userInfo">
+      <p><strong>Email:</strong> <span id="email">email@ejemplo.com</span></p>
+      <p><strong>Rol:</strong> <span id="role">user</span></p>
+    </div>
+
+    <button id="adminBtn" style="display:none;">Probar Admin</button>
+    <div id="adminMessage" style="color:#ff4d4d; text-align:center; margin-top:10px; font-weight:bold;"></div>
+
+    <button id="logoutBtn">Cerrar sesión</button>
+
+    <div id="message"></div>
+
+    <div class="footer">
+      <div class="stack">Node.js | TypeScript | Express | MongoDB</div>
+      <p class="author">Desarrollado por Nick</p>
+    </div>
+  </div>
+
+  <script src="js/dashboard.js"></script>
+</body>
+</html>
